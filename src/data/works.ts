@@ -5,6 +5,7 @@ export type WorkAsset = {
   scale: number;
   // Low-resolution sources render at their natural size instead of being upscaled.
   lowRes?: boolean;
+  presentation?: "screenshot";
   alt?: string;
   caption?: string;
 };
