@@ -7,18 +7,14 @@ const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
   (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
 );
 const dateFormatter = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo" });
+const description = "ものづくりの記録や、日々の雑記を書き留めます。";
 ---
 
-<BaseLayout title="Blog — Natsuki Sato" description="制作過程、材料、3Dプリント、電子工作、インタラクションに関するノート。">
+<BaseLayout title="ブログ — Natsuki Sato" description={description}>
   <main class="page-shell">
     <header class="page-hero">
-      <div>
-        <p class="eyebrow">BLOG / BUILD NOTES</p>
-        <h1 class="page-title">Process over polish.</h1>
-      </div>
-      <p class="page-lede">
-        完成品の説明だけでは消えてしまう、途中の判断、失敗、検証を残します。記事はこのリポジトリのMarkdownで管理しています。
-      </p>
+      <h1 class="page-title">ブログ</h1>
+      <p class="page-lede">{description}</p>
     </header>
 
     <section class="blog-list" aria-label="記事一覧">
