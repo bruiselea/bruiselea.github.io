@@ -4,7 +4,7 @@ description: "周期表らしさと入力装置としての使いやすさ。そ
 publishedAt: 2026-08-20
 tags: ["Keyboard", "PCB", "Making"]
 genres: ["electronics"]
-draft: false
+draft: true
 ---
 
 周期表キーボードは、元素周期表のレイアウトをそのままキー配列へ移すところから始めました。しかし、見た目が周期表に近いだけでは、入力装置として成立しません。
