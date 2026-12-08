@@ -11,24 +11,28 @@ export async function getStaticPaths() {
 interface Props { post: CollectionEntry<"blog"> }
 const { post } = Astro.props;
 const { Content } = await render(post);
+const publishedDate = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo" }).format(post.data.publishedAt);
 ---
 
-<BaseLayout title={`${post.data.title} — Blog`} description={post.data.description}>
+<BaseLayout title={`${post.data.title} — Blog`} description={post.data.description || post.data.title}>
   <main class="page-shell article-page">
     <article>
       <header class="article-header">
         <p class="eyebrow">BUILD NOTE</p>
         <h1>{post.data.title}</h1>
-        <p>{post.data.description}</p>
+        {!post.data.sourceUrl && <p>{post.data.description}</p>}
         <div>
-          <time datetime={post.data.publishedAt.toISOString()}>{post.data.publishedAt.toLocaleDateString("ja-JP")}</time>
-          <span>{post.data.tags.join(" / ")}</span>
+          <time datetime={post.data.publishedAt.toISOString()}>{publishedDate}</time>
+          {post.data.tags.length > 0 && <span>{post.data.tags.join(" / ")}</span>}
         </div>
       </header>
       <div class="article-prose">
         <Content />
       </div>
-      <a class="text-link" href="/blog/">← ブログ一覧へ</a>
+      <div class="article-links">
+        <a class="text-link" href="/blog/">← ブログ一覧へ</a>
+        {post.data.sourceUrl && <a class="text-link" href={post.data.sourceUrl}>noteの原文 ↗</a>}
+      </div>
     </article>
   </main>
   <Footer />
@@ -39,10 +43,22 @@ const { Content } = await render(post);
   .article-header { padding-bottom: clamp(3rem, 7vw, 6rem); border-bottom: 1px solid var(--line); }
   .article-header h1 { max-width: 16ch; margin: 0; font-size: clamp(2.8rem, 7vw, 6.8rem); font-weight: 500; letter-spacing: -.055em; line-height: 1; }
   .article-header > p:not(.eyebrow) { max-width: 42rem; margin: 2rem 0; color: #b5b5bc; font-size: 1.05rem; line-height: 1.9; }
-  .article-header > div { display: flex; gap: 2rem; color: var(--muted); font-family: var(--mono); font-size: .68rem; }
-  .article-prose { max-width: 720px; padding: clamp(3rem, 7vw, 6rem) 0; }
+  .article-header > div { display: flex; flex-wrap: wrap; gap: .6rem 2rem; margin-top: 2rem; color: var(--muted); font-family: var(--mono); font-size: .68rem; }
+  .article-prose { max-width: 720px; padding: clamp(3rem, 7vw, 6rem) 0; overflow-wrap: anywhere; }
   .article-prose :global(p) { margin: 0 0 1.8rem; color: #c2c2c7; font-size: 1.02rem; line-height: 2.05; }
   .article-prose :global(h2) { margin: 4rem 0 1.2rem; font-size: 2rem; font-weight: 540; }
+  .article-prose :global(h3) { margin: 2.5rem 0 .85rem; font-size: 1.35rem; font-weight: 540; }
   .article-prose :global(strong) { color: var(--ink); }
-  .article-page .text-link { margin-bottom: 3rem; }
+  .article-prose :global(a) { color: var(--accent); text-underline-offset: .2em; }
+  .article-prose :global(figure) { margin: 1.8rem 0; }
+  .article-prose :global(img) { display: block; max-width: 100%; height: auto; }
+  .article-prose :global(.article-cover) { margin-bottom: 2rem; }
+  .article-prose :global(figcaption) { margin-top: .65rem; color: var(--muted); font-size: .9rem; line-height: 1.6; }
+  .article-prose :global(li) { margin-bottom: .45rem; line-height: 1.8; }
+  .article-prose :global(blockquote) { margin: 1.5rem 0; padding-left: 1rem; border-left: 2px solid var(--line); }
+  .article-prose :global(pre) { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); overflow-wrap: normal; }
+  .article-prose :global(.article-video) { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+  .article-prose :global(.article-video--short) { max-width: 300px; aspect-ratio: 9 / 16; }
+  .article-prose :global(.article-toc) { margin: 2rem 0; padding: 1rem 1.25rem; border: 1px solid var(--line); }
+  .article-links { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-bottom: 3rem; }
 </style>
