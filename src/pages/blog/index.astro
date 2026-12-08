@@ -6,6 +6,7 @@ import Footer from "../../components/Footer.astro";
 const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
   (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
 );
+const dateFormatter = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo" });
 ---
 
 <BaseLayout title="Blog — Natsuki Sato" description="制作過程、材料、3Dプリント、電子工作、インタラクションに関するノート。">
@@ -27,13 +28,13 @@ const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
             <div class="blog-list__meta">
               <span>{String(index + 1).padStart(2, "0")}</span>
               <time datetime={post.data.publishedAt.toISOString()}>
-                {post.data.publishedAt.toLocaleDateString("ja-JP")}
+                {dateFormatter.format(post.data.publishedAt)}
               </time>
             </div>
             <div>
               <h2>{post.data.title}</h2>
-              <p>{post.data.description}</p>
-              <ul class="tag-list">{post.data.tags.map((tag) => <li>{tag}</li>)}</ul>
+              {post.data.description && <p>{post.data.description}</p>}
+              {post.data.tags.length > 0 && <ul class="tag-list">{post.data.tags.map((tag) => <li>{tag}</li>)}</ul>}
             </div>
             <span aria-hidden="true">↗</span>
           </a>
