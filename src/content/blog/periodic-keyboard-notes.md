@@ -3,6 +3,7 @@ title: "周期表をキー配列にするとき、何を残すか"
 description: "周期表らしさと入力装置としての使いやすさ。その間をどう設計するかを記録する制作ノートです。"
 publishedAt: 2026-08-20
 tags: ["Keyboard", "PCB", "Making"]
+genres: ["electronics"]
 draft: false
 ---
 

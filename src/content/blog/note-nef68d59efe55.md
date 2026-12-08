@@ -3,6 +3,7 @@ title: "3Dプリンターのフィラメント、みんなは何を使ってる�
 description: "「次の1巻、どれにしよう？」。3Dプリンター用のフィラメントを探すと、同じPLAでも定番、マット、高速タイプと選択肢がたくさんあります。商品ページを見比べながら、「結局、使った人は次もこれを買うのかな」と気になりました。 それなら、使ったフィラメン…"
 publishedAt: "2026-11-24T18:36:20.000+09:00"
 tags: []
+genres: ["3d-printing", "app-development"]
 sourceUrl: "https://note.com/nuunnu/n/nef68d59efe55"
 ---
 

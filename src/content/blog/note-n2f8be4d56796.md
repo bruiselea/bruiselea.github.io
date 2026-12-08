@@ -3,6 +3,7 @@ title: "サービス終了したQrio Q-SL1をHomeKitで再利用する"
 description: "中古で入手した初代Qrio Smart Lock（Q-SL1）を、ラズパイとHome Assistantを使ってiPhoneの「ホーム」から操作できるようにしました。玄関にはXIAO ESP32C3をBluetooth中継器として置き、離れた場所の…"
 publishedAt: "2026-11-13T20:43:35.000+09:00"
 tags: ["スマートホーム", "ラズパイ", "esp32", "HomeKit", "Qrio"]
+genres: ["electronics"]
 sourceUrl: "https://note.com/nuunnu/n/n2f8be4d56796"
 ---
 

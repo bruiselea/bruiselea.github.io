@@ -3,6 +3,7 @@ title: "Obsidianでmermaid：図表作成ガイド"
 description: "こんにちは！Obsidianユーザーの皆さん、図表作成で困った経験はありませんか？ 「複雑なアイデアを整理したいけど、どうやって図にすればいいかわからない...」 「PowerPointで図を作るのは面倒だし、テキストベースで管理したい...」 「…"
 publishedAt: "2025-05-25T20:39:19.000+09:00"
 tags: ["最近の学び", "Obsidian", "フローチャート", "図表", "mermaid記法", "完全対応"]
+genres: ["notes"]
 sourceUrl: "https://note.com/nuunnu/n/n81f75f9d4e17"
 ---
 

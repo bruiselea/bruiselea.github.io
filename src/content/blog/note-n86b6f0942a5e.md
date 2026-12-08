@@ -3,6 +3,7 @@ title: "GH1 データ構造メモ"
 description: "毎日Rhinoで挫折して今度こそはということでリベンジです。 こちらの本の内容を勉強しています。"
 publishedAt: "2025-09-04T03:03:38.000+09:00"
 tags: ["grasshopper", "Rhinoceros"]
+genres: ["3d-modeling"]
 sourceUrl: "https://note.com/nuunnu/n/n86b6f0942a5e"
 ---
 

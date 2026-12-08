@@ -3,6 +3,7 @@ title: "えほん『ぎっとはぶ』　⑤「ポストからプル✉️」"
 description: ""
 publishedAt: "2025-05-01T19:49:12.000+09:00"
 tags: ["絵本", "Github", "子ども向け"]
+genres: ["picture-books"]
 sourceUrl: "https://note.com/nuunnu/n/n679bce1c25fb"
 ---
 

@@ -3,6 +3,7 @@ title: "図書館を利用しよう"
 description: "金欠です。 本を読むのは好きとまでは言いませんが人よりも読んでいる自信がある私です。"
 publishedAt: "2025-03-23T06:17:50.000+09:00"
 tags: ["大学", "ライフハック", "図書館"]
+genres: ["notes"]
 sourceUrl: "https://note.com/nuunnu/n/na8b7e1f81cb1"
 ---
 

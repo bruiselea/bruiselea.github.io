@@ -3,6 +3,7 @@ title: "2025/02 作った物集"
 description: "二月は試験も終わり完全フリーだからたくさん作るぞと意気込んでいたのですが、他のプロジェクトが進行したり丸一週間家を空けたりであまり印刷できなかった印象です。 今月は何が作れたのか見ていきましょうか。"
 publishedAt: "2025-02-26T16:50:06.000+09:00"
 tags: ["3Dプリンター", "BambuLab", "3Dプリント", "A1mini"]
+genres: ["3d-printing"]
 sourceUrl: "https://note.com/nuunnu/n/n3769b9cb771a"
 ---
 

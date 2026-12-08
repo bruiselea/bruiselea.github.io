@@ -3,6 +3,7 @@ title: "毎日Rhino Day4 丸っこい椅子"
 description: "今回はこちらの動画をもとに椅子を作りました。 マテリアルとレイヤーのことも勉強できてよかったです。"
 publishedAt: "2025-05-27T00:46:20.000+09:00"
 tags: ["毎日note", "最近の学び", "3DCAD", "Rhinoceros", "全然毎日"]
+genres: ["3d-modeling"]
 sourceUrl: "https://note.com/nuunnu/n/n80d2f2d126b4"
 ---
 
