@@ -3,6 +3,7 @@ title: "Duolingoを辞めた話"
 description: "2年以上続けたDuolingoを辞めました。 単純に面白くない、時間の無駄、Duolingoきっかけで他のアプリを開いて時間が潰れるといった理由からです。"
 publishedAt: "2025-10-30T00:51:42.000+09:00"
 tags: ["duolingo"]
+genres: ["notes"]
 sourceUrl: "https://note.com/nuunnu/n/n0d2aefefa18a"
 ---
 

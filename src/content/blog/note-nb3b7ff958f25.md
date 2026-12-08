@@ -3,6 +3,7 @@ title: "えほん『ぎっとはぶ』　⑥わかれみちの「ブランチ」
 description: ""
 publishedAt: "2025-05-09T19:58:47.000+09:00"
 tags: ["絵本", "Github", "子供向け", "ぎっとはぶ"]
+genres: ["picture-books"]
 sourceUrl: "https://note.com/nuunnu/n/nb3b7ff958f25"
 ---
 

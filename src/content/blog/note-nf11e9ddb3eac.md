@@ -3,6 +3,7 @@ title: "2025/01 作った物集"
 description: "こんにちは。 2025年のすでに2月です。 やっぱり自分の作った作品系は世に放つ方がすっきりするので思考の掃き溜めみたいな感じでやっていきます。"
 publishedAt: "2025-02-11T17:42:25.000+09:00"
 tags: ["3Dプリンター", "単位取得"]
+genres: ["3d-printing"]
 sourceUrl: "https://note.com/nuunnu/n/nf11e9ddb3eac"
 ---
 

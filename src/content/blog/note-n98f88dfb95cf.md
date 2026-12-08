@@ -3,6 +3,7 @@ title: "毎日Rhino Day2"
 description: "毎日ではないですがやってます。 この週末でどこまで追いつけるでしょうか。 今回は六角形のデスク作成でした。"
 publishedAt: "2025-05-24T02:18:11.000+09:00"
 tags: ["毎日note", "3DCAD", "Rhinoceros"]
+genres: ["3d-modeling"]
 sourceUrl: "https://note.com/nuunnu/n/n98f88dfb95cf"
 ---
 

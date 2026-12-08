@@ -3,6 +3,7 @@ title: "ParamaCraftで簡単モデリング"
 description: "3dプリンタを買ったはいいがデータ作成が難しすぎると感じた人も多いかと思います。 現在ネット上には簡単にモデリングができるサイトがたくさんあり、こんな簡単にも造形することが可能であることがわかってもらえたらいいなと思います。"
 publishedAt: "2025-04-06T00:56:19.000+09:00"
 tags: ["3Dプリンター", "3dモデリング", "BambuLab", "paramacraft_com", "paramacraft"]
+genres: ["3d-printing", "3d-modeling"]
 sourceUrl: "https://note.com/nuunnu/n/ndab3b7987297"
 ---
 

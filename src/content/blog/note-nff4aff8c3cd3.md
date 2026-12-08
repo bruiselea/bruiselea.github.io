@@ -3,6 +3,7 @@ title: "Mac を放置するとスタックチャンの顔が出てくるスク�
 description: "リポジトリ: 「画面を開いたまま放置すると、スタックちゃんの顔になる」——それだけのアイデアから始めた。"
 publishedAt: "2026-06-06T01:57:09.000+09:00"
 tags: ["アプリ開発", "MacBook", "Github", "swift", "stackchan"]
+genres: ["app-development"]
 sourceUrl: "https://note.com/nuunnu/n/nff4aff8c3cd3"
 ---
 

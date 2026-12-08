@@ -3,6 +3,7 @@ title: "タブは3つまで。集中のために作ったChrome拡張「3Tabs」
 description: "ブラウザのタブを開きすぎて、結局どれも読んでいない。そんな状態が嫌で、1ウィンドウのタブを3個までに制限するChrome拡張「3Tabs」を作りました。この記事はその実装の記録です。同じようにタブ制限系の拡張を作りたい人の参考になればうれしいです。…"
 publishedAt: "2026-06-14T21:34:05.000+09:00"
 tags: ["アプリ開発", "chrome拡張機能", "vibecode"]
+genres: ["app-development"]
 sourceUrl: "https://note.com/nuunnu/n/ncfca82e32a2c"
 ---
 

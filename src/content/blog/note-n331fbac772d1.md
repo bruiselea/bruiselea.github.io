@@ -3,6 +3,7 @@ title: "ドライバービットホルダー　3DP制作物①"
 description: "3月まで2ヶ月だけその月作った作品を公開していたのですがあまりにも続かなかったのでどうやったら続けられるか考えたところ、作るたびnoteを書けば良いのかという結論になりました。 というわけで本日作ったものはIKEAの有孔ボードSkadisに取り付け…"
 publishedAt: "2025-08-28T07:53:38.000+09:00"
 tags: ["ツール", "自作", "A1mini", "3DPrint", "skadis"]
+genres: ["3d-printing"]
 sourceUrl: "https://note.com/nuunnu/n/n331fbac772d1"
 ---
 

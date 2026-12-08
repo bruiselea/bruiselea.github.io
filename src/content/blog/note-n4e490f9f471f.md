@@ -3,6 +3,7 @@ title: "Cursor x Claude AIペアプログラミングの新時代"
 description: "最近は色々おもちゃが増えすぎて体が足りません。しかし、その中でも私の開発スタイルを根本から変えてしまったツールがあります。それが「Cursor」です。 正直に言うと、最初は半信半疑でした。「AIが本当にコーディングを手伝ってくれるって？また大げさな…"
 publishedAt: "2025-05-24T21:10:14.000+09:00"
 tags: ["Claude", "Obsidian", "Cursor", "vibeCoding", "驚き屋"]
+genres: ["app-development"]
 sourceUrl: "https://note.com/nuunnu/n/n4e490f9f471f"
 ---
 

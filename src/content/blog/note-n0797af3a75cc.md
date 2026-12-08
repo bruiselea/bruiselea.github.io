@@ -3,6 +3,7 @@ title: "毎日Rhino一日目"
 description: "Fusionでは曲線の表現に限界があると感じたのでRhinoを触ることにした。 一時期Grasshopperだけを勉強するとかいう無謀なことをしていたので基礎をしっかり押さえてから再挑戦したい。 今回は教材にyoutubeの動画を使った。 音声でど…"
 publishedAt: "2025-05-10T19:48:10.000+09:00"
 tags: ["毎日投稿", "CAD", "Rhino初心者"]
+genres: ["3d-modeling"]
 sourceUrl: "https://note.com/nuunnu/n/n0797af3a75cc"
 ---
 

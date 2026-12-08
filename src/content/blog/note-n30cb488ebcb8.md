@@ -3,6 +3,7 @@ title: "PETGの印刷時に気泡ができてしまう？"
 description: "PETGの印刷時に気泡ができてるときにどうやって解決したかメモ程度に書き残します。 印刷途中で温度を245℃から235℃に下げた。 境目がわかりやすい"
 publishedAt: "2025-05-12T04:32:27.000+09:00"
 tags: ["3Dプリンター", "PETG"]
+genres: ["3d-printing"]
 sourceUrl: "https://note.com/nuunnu/n/n30cb488ebcb8"
 ---
 

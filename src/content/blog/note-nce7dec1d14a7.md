@@ -3,6 +3,7 @@ title: "えほん『ぎっとはぶ』　①「初めまして、ぎっとはぶ
 description: ""
 publishedAt: "2025-04-25T23:59:12.000+09:00"
 tags: ["絵本", "Github", "子ども向け"]
+genres: ["picture-books"]
 sourceUrl: "https://note.com/nuunnu/n/nce7dec1d14a7"
 ---
 

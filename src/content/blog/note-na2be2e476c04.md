@@ -3,6 +3,7 @@ title: "1万時間を積み上げる。iPhoneアプリ「10,000 Hours」を作�
 description: "自分は、昔から努力を続けるのがあまり得意ではありません。 何かを始めても、成果が見えないと「本当に前に進んでいるのかな」と思ってしまい、いつの間にかやめてしまう。そんなことを何度も繰り返してきました。"
 publishedAt: "2026-09-04T14:34:41.000+09:00"
 tags: ["個人開発", "アプリ開発", "iOSアプリ開発"]
+genres: ["app-development"]
 sourceUrl: "https://note.com/nuunnu/n/na2be2e476c04"
 ---
 

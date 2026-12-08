@@ -3,6 +3,7 @@ title: "MakerChip作りました"
 description: "3Dプリントを始めたての方はこちらの記事をご覧ください。よくまとまっていて読みやすいです。 このようにスライドパズルのように動かすことができて、遊べます。 こちらからダウンロードをできるようにしたのでぜひお試しください！"
 publishedAt: "2025-06-21T20:12:57.000+09:00"
 tags: ["3Dプリンター", "BambuLab", "BambuLabA1", "MakerChip"]
+genres: ["3d-printing"]
 sourceUrl: "https://note.com/nuunnu/n/n2ace69bdef23"
 ---
 

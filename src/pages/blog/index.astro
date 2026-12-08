@@ -2,27 +2,41 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Footer from "../../components/Footer.astro";
+import { blogGenres, blogGenreIds } from "../../data/blog-genres";
 
 const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
   (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
 );
 const dateFormatter = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo" });
 const description = "ものづくりの記録や、日々の雑記を書き留めます。";
+const listedGenres = new Set(posts.flatMap(({ data }) => data.genres));
+const filters = blogGenreIds.filter((genre) => listedGenres.has(genre));
 ---
 
-<BaseLayout title="ブログ — Natsuki Sato" description={description}>
+<BaseLayout title="Blog — Natsuki Sato" description={description}>
   <main class="page-shell">
     <header class="page-hero">
-      <h1 class="page-title">ブログ</h1>
+      <h1 class="page-title">Blog</h1>
       <p class="page-lede">{description}</p>
     </header>
 
-    <section class="blog-list" aria-label="記事一覧">
-      {posts.map((post, index) => (
-        <article>
+    <div class="blog-filter" data-blog-filter hidden>
+      <div class="blog-filter__choices" role="group" aria-label="ジャンル">
+        <button type="button" data-genre="all" aria-pressed="true" aria-controls="blog-articles">すべて</button>
+        {filters.map((genre) => (
+          <button type="button" data-genre={genre} aria-pressed="false" aria-controls="blog-articles">
+            {blogGenres[genre]}
+          </button>
+        ))}
+      </div>
+      <p class="blog-filter__count" data-blog-count role="status">{posts.length}件</p>
+    </div>
+
+    <section class="blog-list" id="blog-articles" aria-label="記事一覧">
+      {posts.map((post) => (
+        <article data-genres={post.data.genres.join(" ")}>
           <a href={`/blog/${post.id}/`}>
             <div class="blog-list__meta">
-              <span>{String(index + 1).padStart(2, "0")}</span>
               <time datetime={post.data.publishedAt.toISOString()}>
                 {dateFormatter.format(post.data.publishedAt)}
               </time>
@@ -41,15 +55,64 @@ const description = "ものづくりの記録や、日々の雑記を書き留�
   <Footer />
 </BaseLayout>
 
+<script>
+  const filterBar = document.querySelector<HTMLElement>("[data-blog-filter]");
+  const count = filterBar?.querySelector<HTMLElement>("[data-blog-count]");
+
+  if (filterBar && count) {
+    const buttons = Array.from(filterBar.querySelectorAll<HTMLButtonElement>("button[data-genre]"));
+    const articles = document.querySelectorAll<HTMLElement>("#blog-articles article[data-genres]");
+
+    const applyFilter = () => {
+      const requested = new URL(window.location.href).searchParams.get("genre");
+      const selected = buttons.find((button) => button.dataset.genre === requested)?.dataset.genre ?? "all";
+      let visible = 0;
+
+      for (const button of buttons) {
+        button.setAttribute("aria-pressed", String(button.dataset.genre === selected));
+      }
+      for (const article of articles) {
+        article.hidden = selected !== "all" && !article.dataset.genres?.split(" ").includes(selected);
+        if (!article.hidden) visible += 1;
+      }
+      count.textContent = `${visible}件`;
+    };
+
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        const url = new URL(window.location.href);
+        const selected = button.dataset.genre;
+        if (selected === "all") url.searchParams.delete("genre");
+        else if (selected) url.searchParams.set("genre", selected);
+        if (url.href === window.location.href) return;
+
+        window.history.pushState(null, "", url);
+        applyFilter();
+      });
+    }
+
+    window.addEventListener("popstate", applyFilter);
+    applyFilter();
+    filterBar.hidden = false;
+  }
+</script>
+
 <style>
+  .blog-filter { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .75rem 1.25rem; padding: 1.2rem 0; }
+  .blog-filter[hidden] { display: none; }
+  .blog-filter__choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .blog-filter__choices button { min-height: 44px; padding: .45rem .8rem; border: 1px solid var(--line); border-radius: .35rem; color: var(--ink); background: transparent; cursor: pointer; }
+  .blog-filter__choices button:hover { border-color: var(--accent); }
+  .blog-filter__choices button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .blog-filter__choices button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: #301912; }
+  .blog-filter__count { margin: 0; color: var(--muted); font-size: .875rem; }
   .blog-list { border-top: 1px solid var(--line); }
   .blog-list article { border-bottom: 1px solid var(--line); }
   .blog-list article > a { display: grid; grid-template-columns: 160px 1fr auto; gap: clamp(1.5rem, 5vw, 5rem); align-items: start; padding: clamp(2rem, 5vw, 4rem) 0; text-decoration: none; }
   .blog-list article > a:hover h2 { color: var(--accent); }
-  .blog-list__meta { display: flex; flex-direction: column; gap: .6rem; color: var(--muted); font-family: var(--mono); font-size: .68rem; }
-  .blog-list__meta span { color: var(--accent); }
+  .blog-list__meta { color: var(--muted); font-family: var(--mono); font-size: .68rem; }
   .blog-list h2 { max-width: 22ch; margin: 0 0 1rem; font-size: clamp(1.7rem, 3.5vw, 3.4rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.2; }
   .blog-list p { max-width: 48rem; margin: 0 0 2rem; color: var(--muted); line-height: 1.8; }
   .blog-list article > a > span { color: var(--accent); }
-  @media (max-width: 760px) { .blog-list article > a { grid-template-columns: 1fr auto; } .blog-list__meta { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; } }
+  @media (max-width: 760px) { .blog-list article > a { grid-template-columns: 1fr auto; } .blog-list__meta { grid-column: 1 / -1; } }
 </style>

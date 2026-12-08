@@ -3,6 +3,7 @@ title: "立体設計通信252模モデリング"
 description: "サボってます 相変わらず人の真似事ですが新しい発見ばかりです。"
 publishedAt: "2025-07-04T17:42:54.000+09:00"
 tags: ["3DCAD", "Fusion", "3DPrint", "立体設計通信"]
+genres: ["3d-printing", "3d-modeling"]
 sourceUrl: "https://note.com/nuunnu/n/n03def029f933"
 ---
 

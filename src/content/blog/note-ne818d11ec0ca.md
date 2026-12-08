@@ -3,6 +3,7 @@ title: "CMF Headphone Proレビュー"
 description: "今年出たばかりなのに今回のAmazonプライムブラックフライデーセールでなんと 3,000円 も安くなっている（悔しい）ヘッドホンの一ヶ月使用レビューです！ CMFは特徴的デザインで知られるNothingの廉価ブランド、いわばユニクロに対するGUの…"
 publishedAt: "2025-11-26T21:31:17.000+09:00"
 tags: ["ガジェット", "レビュー", "ヘッドホン", "nothing", "CMF"]
+genres: ["electronics"]
 sourceUrl: "https://note.com/nuunnu/n/ne818d11ec0ca"
 ---
 
