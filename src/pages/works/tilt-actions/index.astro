@@ -1,0 +1,39 @@
+---
+import Layout from '../../../layouts/TiltActionsLayout.astro';
+const screens = [
+  ['01-open.png', '右に傾けたことを示す円の画面', '傾けた向きが、すぐ分かる。'],
+  ['02-setup.png', 'ショートカットを追加する3つの手順', '用意されたショートカットを追加。'],
+  ['03-press.png', 'アクションボタンの位置と割り当て方', '傾けたまま、長押し。'],
+  ['04-eight.png', '8方向で右上に傾けた画面', '斜めを加える8方向は、買い切り。'],
+  ['05-tuning.png', '反応する角度を調整する画面', '角度は自分好みに。'],
+];
+---
+<Layout title="Tilt Actions — 傾けて、アプリを開く。 | nuunnu.com" description="iPhoneを傾けたままアクションボタンを長押し。向きごとに好きなアプリを開けるiPhoneアプリ。">
+  <header class="hundred-hero">
+    <div>
+      <p class="eyebrow">iPHONE APP</p>
+      <h1>Tilt <span>Actions</span></h1>
+      <p class="hundred-lead">傾けて、アプリを開く。</p>
+      <p class="hundred-muted">iPhoneを傾けたまま、アクションボタンを長押し。<br />傾けた向きごとに、好きなアプリを開けます。</p>
+      <p class="hundred-status">公開準備中</p>
+    </div>
+    <img src="/works/tilt-actions/app-icon.png" alt="Tilt Actionsのアプリアイコン" width="1024" height="1024" />
+  </header>
+  <section class="hundred-section hundred-features" aria-label="できること">
+    <article><h2>4方向は無料。</h2><p>左・右・奥・手前に、好きなアプリを。斜めを加えて8つのアプリを使い分ける「8方向」は、アプリ内課金の買い切りです。定期購入ではありません。</p></article>
+    <article><h2>いつもの持ち方で。</h2><p>普段iPhoneを持つ角度を中央として登録できます。反応する角度も向きごとに調整できます。</p></article>
+    <article><h2>ショートカットで開く。</h2><p>用意されたショートカットを「ショートカット」アプリに追加し、向きごとに開くアプリを選びます。</p></article>
+  </section>
+  <section class="hundred-section" aria-labelledby="screens-title">
+    <h2 id="screens-title">使うのは、こんな画面。</h2>
+    <div class="hundred-screens">
+      {screens.map(([file, alt, caption]) => <figure><img src={`/works/tilt-actions/${file}`} alt={alt} width="1320" height="2868" loading="lazy" decoding="async" /><figcaption>{caption}</figcaption></figure>)}
+    </div>
+  </section>
+  <section class="hundred-section" aria-labelledby="requirements-title">
+    <h2 id="requirements-title">使えるiPhone</h2>
+    <p class="hundred-muted">iOS 26以降のiPhone。アクションボタンがない機種では「背面タップ」に割り当てて使えます。</p>
+    <p class="hundred-muted">アカウント登録は不要。傾きの情報や設定を外部へ送信しません。</p>
+    <div class="hundred-links"><a class="primary-link" href="/works/tilt-actions/support/">使い方・お問い合わせ →</a><a class="text-link" href="/works/tilt-actions/privacy/">プライバシーポリシー →</a></div>
+  </section>
+</Layout>

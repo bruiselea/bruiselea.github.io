@@ -1,0 +1,21 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/do-100-hours.css';
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+---
+<BaseLayout title={title} description={description} image="/works/tilt-actions/app-icon.png">
+  <main class="page-shell hundred-page">
+    <nav class="hundred-nav" aria-label="Tilt Actions">
+      <a href="/works/">← WORKS</a>
+      <div>
+        <a href="/works/tilt-actions/">アプリ</a>
+        <a href="/works/tilt-actions/support/">サポート</a>
+        <a href="/works/tilt-actions/privacy/">プライバシー</a>
+      </div>
+    </nav>
+    <slot />
+  </main>
+  <Footer />
+</BaseLayout>
